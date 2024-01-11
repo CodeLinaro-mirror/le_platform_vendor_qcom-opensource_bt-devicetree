@@ -5,6 +5,10 @@
 #include <dt-bindings/sound/qcom,q6dsp-lpass-ports.h>
 
 &soc{
+	slimbam: dma-controller@3a84000 {
+		status = "okay";
+	};
+
 	slim_msm: slim-ngd@3ac0000 {
 		status = "okay";
 		ngd@1 {
