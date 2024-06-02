@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-3-Clause
 /*
- * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * Copyright (c) 2023-2024 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 #include <dt-bindings/sound/qcom,q6dsp-lpass-ports.h>
 
@@ -47,6 +47,17 @@
 
 		codec {
 			sound-dai = <&slimbus 1>;
+		};
+	};
+	slimbus-a2dp-tx0-dai-link {
+		link-name = "SLIM-DEV1-TX-9";
+
+		cpu {
+			sound-dai = <&q6apmbedai SLIMBUS_0_TX>;
+		};
+
+		codec {
+			sound-dai = <&slimbus 4>;
 		};
 	};
 };
