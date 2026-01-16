@@ -15,7 +15,7 @@
 		input-disable;
 		output-enable;
 		bias-disable;
-		power-source = <2>;
+		power-source = <1>;
 	};
 	bt_fmd_clk_en: bt_fmd_clk_en {
 		pins = "gpio3";
@@ -44,8 +44,8 @@
 		nvmem-cell-names = "fmd_set", "fmd_chg_pon", "fmd_cnt2_stop";
 		nvmem-cells = <&fmd_set>, <&fmd_chg_pon>, <&fmd_cnt2_stop>;
 
-		pinctrl-names = "bt_en", "sw_ctrl", "bt_fmd_clk_en";
-		pinctrl-0 = <&bt_en>;
+		pinctrl-names = "default", "sw_ctrl", "bt_fmd_clk_en";
+		pinctrl-0 = <&bt_en>;              // default -> bt_en
 		pinctrl-1 = <&cnss_bt_sw_ctrl>;
 		pinctrl-2 = <&bt_fmd_clk_en>;
 
